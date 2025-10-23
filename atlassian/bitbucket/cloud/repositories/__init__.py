@@ -133,7 +133,7 @@ class WorkspaceRepositories(RepositoriesBase):
         return exists
 
 
-class ProjectRepositories(RepositoriesBase):
+class ProjectRepositories():
     def __init__(self, url, *args, **kwargs):
         super(ProjectRepositories, self).__init__(url, *args, **kwargs)
 
