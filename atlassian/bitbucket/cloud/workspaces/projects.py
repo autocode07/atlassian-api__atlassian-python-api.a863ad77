@@ -7,8 +7,6 @@ from ..repositories import ProjectRepositories
 
 
 class Projects(BitbucketCloudBase):
-    def __init__(self, url, *args, **kwargs):
-        super(Projects, self).__init__(url, *args, **kwargs)
 
     def __get_object(self, data):
         return Project(data, **self._new_session_args)
